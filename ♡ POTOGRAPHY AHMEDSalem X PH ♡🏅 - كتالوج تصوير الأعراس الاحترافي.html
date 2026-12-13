@@ -1,0 +1,1440 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>♡ POTOGRAPHY AHMEDSalem X PH ♡🏅 | كتالوج تصوير الأعراس</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Amiri, Cairo & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..800;1,400..600&display=swap" rel="stylesheet">
+
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#0b0b0c',
+                        velvet: '#141416',
+                        ivory: '#f6f2ea',
+                        gold: {
+                            DEFAULT: '#d4af37',
+                            light: '#e8d08d',
+                            dark: '#a98520',
+                            muted: 'rgba(212, 175, 55, 0.22)'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Amiri', 'serif'],
+                        sans: ['Cairo', 'sans-serif'],
+                        editorial: ['Playfair Display', 'serif']
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        /* Editorial Dark Lookbook Base */
+        body {
+            background-color: #0b0b0c;
+            color: #f6f2ea;
+            font-family: 'Cairo', sans-serif;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Champagne Gold Gradient Text */
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #f3e2a2 0%, #d4af37 50%, #aa8922 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Luxury Glassmorphism Cards & Bars */
+        .glass-card {
+            background: rgba(20, 20, 22, 0.72);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(212, 175, 55, 0.22);
+            transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .glass-card:hover {
+            border-color: rgba(212, 175, 55, 0.58);
+            box-shadow: 0 20px 50px -15px rgba(212, 175, 55, 0.16);
+        }
+
+        /* Highlighted Most Popular Package Card */
+        .featured-shimmer {
+            position: relative;
+            background: linear-gradient(160deg, rgba(28, 25, 19, 0.94) 0%, rgba(16, 16, 18, 0.96) 100%);
+            border: 1px solid rgba(212, 175, 55, 0.68);
+            box-shadow: 0 0 42px rgba(212, 175, 55, 0.2);
+        }
+
+        /* Primary Gold CTA Button */
+        .btn-gold {
+            background: linear-gradient(135deg, #e8d08d 0%, #d4af37 55%, #b89225 100%);
+            color: #0b0b0c;
+            transition: all 0.3s ease;
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 28px rgba(212, 175, 55, 0.38);
+            filter: brightness(1.06);
+        }
+
+        /* Ken Burns Slow Zoom Animation on Hero */
+        @keyframes kenBurns {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.08); }
+            100% { transform: scale(1); }
+        }
+
+        .animate-ken-burns {
+            animation: kenBurns 22s ease-in-out infinite;
+        }
+
+        /* Floating WhatsApp Pulse */
+        @keyframes whatsappPulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.65); }
+            70% { box-shadow: 0 0 0 16px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        .whatsapp-pulse {
+            animation: whatsappPulse 2.3s infinite;
+        }
+
+        /* Gallery Hover Scale */
+        .catalog-item img {
+            transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .catalog-item:hover img {
+            transform: scale(1.07);
+        }
+
+        /* Scroll Reveal Transitions */
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #0b0b0c;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #332e22;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #d4af37;
+        }
+
+        code, pre {
+            direction: ltr;
+            text-align: left;
+        }
+    </style>
+</head>
+<body class="selection:bg-gold selection:text-obsidian">
+
+    <!-- ==================== 1. STICKY GLASSMORPHIC NAVBAR ==================== -->
+    <header class="fixed top-0 left-0 right-0 z-50 px-3 sm:px-6 pt-3">
+        <nav class="max-w-7xl mx-auto glass-card rounded-2xl px-4 sm:px-6 py-3 flex items-center justify-between shadow-2xl">
+            <!-- Brand Title -->
+            <a href="#hero" class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 shrink-0 rounded-full border border-gold/50 bg-gold/10 flex items-center justify-center text-gold">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+                    </svg>
+                </div>
+                <div class="truncate">
+                    <div id="nav-brand-name" class="font-serif text-sm sm:text-lg font-bold text-gold-gradient truncate leading-tight">
+                        ♡ POTOGRAPHY AHMEDSalem X PH ♡🏅
+                    </div>
+                    <div class="text-[10px] sm:text-[11px] text-ivory/60 tracking-wide">
+                        ♡ احجز يومك الان ♡
+                    </div>
+                </div>
+            </a>
+
+            <!-- Desktop Links -->
+            <div class="hidden lg:flex items-center gap-7 text-sm font-medium text-ivory/80">
+                <a href="#hero" class="hover:text-gold transition">الرئيسية</a>
+                <a href="#catalog" class="hover:text-gold transition">الكتالوج</a>
+                <a href="#packages" class="hover:text-gold transition">الباكدجات</a>
+                <a href="#testimonials" class="hover:text-gold transition">آراء العرسان</a>
+                <a href="#footer" class="hover:text-gold transition">تواصل معنا</a>
+            </div>
+
+            <!-- Owner Login Trigger -->
+            <button onclick="openOwnerModal()" class="shrink-0 flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2 rounded-xl border border-gold/45 text-gold hover:bg-gold hover:text-obsidian transition text-xs sm:text-sm font-bold">
+                <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                </svg>
+                <span id="nav-owner-label">دخول المالك</span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ==================== 2. CINEMATIC HERO SECTION ==================== -->
+    <section id="hero" class="relative min-h-screen flex flex-col justify-between pt-28 pb-10 px-4 sm:px-8 overflow-hidden">
+        <!-- Background Image with Ken Burns Motion -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1920&q=85"
+                 onerror="this.src='https://placehold.co/1920x1080/141416/d4af37?text=Ahmed+Salem+Photography'"
+                 alt="تصوير أعراس سينمائي"
+                 class="w-full h-full object-cover object-center animate-ken-burns">
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/65 to-obsidian/55"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-obsidian/80 via-transparent to-obsidian/80"></div>
+        </div>
+
+        <!-- Center Editorial Headline -->
+        <div class="relative z-10 max-w-4xl mx-auto text-center my-auto py-12">
+            <div class="inline-flex items-center gap-2 px-5 py-1.5 rounded-full border border-gold/50 bg-obsidian/60 backdrop-blur-md mb-6 shadow-lg">
+                <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+                <span class="text-xs sm:text-sm font-bold text-gold tracking-wide">♡ احجز يومك الان ♡</span>
+            </div>
+
+            <p class="font-editorial italic text-gold-light/90 text-sm sm:text-base tracking-[0.18em] uppercase mb-3">
+                Editorial Wedding Lookbook & Catalog
+            </p>
+
+            <h1 id="hero-brand-name" class="font-serif text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-gold-gradient leading-tight mb-6 drop-shadow-2xl">
+                ♡ POTOGRAPHY AHMEDSalem X PH ♡🏅
+            </h1>
+
+            <p class="text-lg sm:text-2xl text-ivory/90 font-light max-w-2xl mx-auto leading-relaxed mb-9">
+                كل لحظة في فرحك تستحق تُروى كحكاية سينمائية لا تُنسى..
+                <span class="block text-sm sm:text-base text-gold-light/90 mt-2 font-semibold">♡ Packages available now ♡</span>
+            </p>
+
+            <!-- Hero CTAs -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-md sm:max-w-none mx-auto">
+                <a href="#packages" class="btn-gold w-full sm:w-auto px-8 py-4 rounded-2xl font-extrabold text-sm sm:text-base flex items-center justify-center gap-2 shadow-2xl">
+                    <span>♡ Packages available now ♡</span>
+                    <svg class="w-4 h-4 rotate-180" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                    </svg>
+                </a>
+                <a href="#catalog" class="w-full sm:w-auto px-8 py-4 rounded-2xl border border-gold/60 bg-obsidian/45 backdrop-blur-md text-ivory hover:bg-gold/15 hover:border-gold transition font-semibold text-sm sm:text-base flex items-center justify-center gap-2">
+                    <span>شاهد معرض الأعمال</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Quick Value Bar -->
+        <div class="relative z-10 max-w-5xl mx-auto w-full mt-6">
+            <div class="glass-card rounded-2xl px-4 py-4 grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                <div class="flex flex-col items-center gap-1">
+                    <span class="text-gold text-sm font-bold">تغطية شاملة</span>
+                    <span class="text-[11px] text-ivory/65">من التحضيرات لنهاية الحفل</span>
+                </div>
+                <div class="flex flex-col items-center gap-1">
+                    <span class="text-gold text-sm font-bold">تعديل سينمائي</span>
+                    <span class="text-[11px] text-ivory/65">ألوان فاخرة بمستوى المجلات</span>
+                </div>
+                <div class="flex flex-col items-center gap-1">
+                    <span class="text-gold text-sm font-bold">ألبومات فاخرة</span>
+                    <span class="text-[11px] text-ivory/65">طباعة ملكية تعيش العمر</span>
+                </div>
+                <div class="flex flex-col items-center gap-1">
+                    <span class="text-gold text-sm font-bold">جودة أصلية كاملة</span>
+                    <span class="text-[11px] text-ivory/65">حفظ الصور بدقتها الكاملة</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. FEATURED HIGHLIGHTS STRIP ==================== -->
+    <section class="py-14 px-4 sm:px-8 border-y border-gold/15 bg-velvet/50">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 text-center reveal">
+            <div class="glass-card rounded-2xl p-6">
+                <div class="font-editorial text-4xl sm:text-5xl font-bold text-gold-gradient mb-2">500+</div>
+                <div class="text-ivory font-semibold text-base mb-1">قصة حب موثقة</div>
+                <p class="text-xs text-ivory/60">خبرة حقيقية في توثيق أرقى حفلات الزفاف والخطوبة</p>
+            </div>
+            <div class="glass-card rounded-2xl p-6">
+                <div class="font-editorial text-4xl sm:text-5xl font-bold text-gold-gradient mb-2">4K</div>
+                <div class="text-ivory font-semibold text-base mb-1">جودة سينمائية فائقة</div>
+                <p class="text-xs text-ivory/60">عدسات احترافية وإضاءة متكاملة لكل لقطة</p>
+            </div>
+            <div class="glass-card rounded-2xl p-6">
+                <div class="font-editorial text-4xl sm:text-5xl font-bold text-gold-gradient mb-2">24/7</div>
+                <div class="text-ivory font-semibold text-base mb-1">حجز فوري عبر واتساب</div>
+                <p class="text-xs text-ivory/60">تواصل مباشر وتأكيد فوري لتاريخ يوم عمرك</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. FILTERABLE PORTFOLIO CATALOG ==================== -->
+    <section id="catalog" class="py-20 sm:py-28 px-4 sm:px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-12 reveal">
+            <span class="font-editorial italic text-gold text-sm tracking-[0.2em] uppercase block mb-2">The Lookbook</span>
+            <h2 class="font-serif text-4xl sm:text-5xl font-bold text-ivory mb-4">معرض الأعمال (الكتالوج)</h2>
+            <p class="text-ivory/65 max-w-xl mx-auto text-sm sm:text-base">
+                تصفح أحدث جلسات التصوير واضغط على أي صورة لمشاهدتها بالحجم الكامل أو حجز نفس الستايل مباشرة
+            </p>
+            <div class="w-24 h-0.5 bg-gradient-to-r from-transparent via-gold to-transparent mx-auto mt-5"></div>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div id="catalog-filters" class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-12 reveal">
+            <button onclick="filterCatalog('الكل')" data-filter="الكل" class="filter-pill px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition bg-gold text-obsidian border border-gold shadow-lg">الكل</button>
+            <button onclick="filterCatalog('فوتوسيشن')" data-filter="فوتوسيشن" class="filter-pill px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition glass-card text-ivory/80 hover:text-gold">فوتوسيشن</button>
+            <button onclick="filterCatalog('كتب كتاب')" data-filter="كتب كتاب" class="filter-pill px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition glass-card text-ivory/80 hover:text-gold">كتب كتاب</button>
+            <button onclick="filterCatalog('فرح')" data-filter="فرح" class="filter-pill px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition glass-card text-ivory/80 hover:text-gold">فرح</button>
+            <button onclick="filterCatalog('تفاصيل العرسان')" data-filter="تفاصيل العرسان" class="filter-pill px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition glass-card text-ivory/80 hover:text-gold">تفاصيل العرسان</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+            <!-- Dynamically rendered -->
+        </div>
+    </section>
+
+    <!-- ==================== 5. PACKAGES & PRICING SECTION ==================== -->
+    <section id="packages" class="py-20 sm:py-28 px-4 sm:px-8 relative overflow-hidden">
+        <!-- Ambient Gold Glow -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-gold/5 rounded-full blur-[130px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="text-center mb-14 reveal">
+                <span class="text-gold text-xs sm:text-sm font-bold tracking-widest uppercase block mb-2">♡ احجز يومك الان ♡</span>
+                <h2 class="font-serif text-4xl sm:text-5xl font-bold text-gold-gradient mb-4">♡ Packages available now ♡</h2>
+                <p class="text-ivory/75 max-w-2xl mx-auto text-sm sm:text-base">
+                    ♡ احجز يومك الان ♡ — اختر الباكدج المناسبة ليوم عمرك واضغط على أيقونة الواتساب أو منصات التواصل ليتم تجهيز رسالة الترحيب والحجز تلقائياً
+                </p>
+                <div class="w-24 h-0.5 bg-gradient-to-r from-transparent via-gold to-transparent mx-auto mt-5"></div>
+            </div>
+
+            <!-- Packages Grid -->
+            <div id="packages-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 items-stretch reveal">
+                <!-- Dynamically rendered -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. TESTIMONIALS SECTION ==================== -->
+    <section id="testimonials" class="py-20 sm:py-24 px-4 sm:px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-12 reveal">
+            <span class="font-editorial italic text-gold text-sm tracking-[0.2em] uppercase block mb-2">Love Letters</span>
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold text-ivory mb-3">آراء العرسان</h2>
+            <p class="text-ivory/60 text-sm">كلمات نفتخر بها من عرسان وثقنا أجمل لحظاتهم</p>
+            <div class="w-20 h-0.5 bg-gradient-to-r from-transparent via-gold to-transparent mx-auto mt-4"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
+            <div class="glass-card rounded-3xl p-7 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center gap-1 text-gold mb-4 text-sm">★★★★★</div>
+                    <p class="text-ivory/85 text-sm leading-relaxed mb-6">
+                        "بجد من أحسن القرارات اللي خدناها في فرحنا! أحمد سالم وفريقه مريحين جداً في التعامل والصور طالعة كأنها من مجلة عالمية. كل تفصيلة صغيرة اتلقطت بإحساس عالي."
+                    </p>
+                </div>
+                <div class="border-t border-gold/20 pt-4">
+                    <div class="font-serif text-lg font-bold text-gold-light">يوسف & مريم</div>
+                    <div class="text-[11px] text-ivory/50">حفل زفاف — القاهرة</div>
+                </div>
+            </div>
+
+            <div class="glass-card rounded-3xl p-7 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center gap-1 text-gold mb-4 text-sm">★★★★★</div>
+                    <p class="text-ivory/85 text-sm leading-relaxed mb-6">
+                        "السيشن كان تحفة والتعديل السينمائي فاق توقعاتنا بكتير. الألبوم المطبوع خامته ملكية والتسليم كان سريع جداً في الميعاد. شكراً ليك يا أستاذ أحمد على الإبداع ده."
+                    </p>
+                </div>
+                <div class="border-t border-gold/20 pt-4">
+                    <div class="font-serif text-lg font-bold text-gold-light">كريم & سارة</div>
+                    <div class="text-[11px] text-ivory/50">كتب كتاب وفوتوسيشن</div>
+                </div>
+            </div>
+
+            <div class="glass-card rounded-3xl p-7 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center gap-1 text-gold mb-4 text-sm">★★★★★</div>
+                    <p class="text-ivory/85 text-sm leading-relaxed mb-6">
+                        "أكتر حاجة عجبتنا إننا محسيناش بتوتر خالص قدام الكاميرا. الفيديو البرومو والصور خلت كل صحابنا وأهلنا ينبهروا. ننصح بيه لأي عروسين بيدوروا على الفخامة."
+                    </p>
+                </div>
+                <div class="border-t border-gold/20 pt-4">
+                    <div class="font-serif text-lg font-bold text-gold-light">عمر & نورهان</div>
+                    <div class="text-[11px] text-ivory/50">الباكدج الملكية الشاملة</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. CLOSING CALL-TO-ACTION BANNER ==================== -->
+    <section class="py-16 px-4 sm:px-8 max-w-6xl mx-auto reveal">
+        <div class="featured-shimmer rounded-3xl p-8 sm:p-14 text-center relative overflow-hidden">
+            <div class="relative z-10">
+                <span class="inline-block text-xs sm:text-sm font-bold text-gold tracking-widest mb-3">♡ احجز يومك الان ♡</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-ivory mb-4 leading-snug">
+                    يوم عمرك لا يتكرر.. احجز تاريخك قبل اكتمال الحجوزات
+                </h2>
+                <p class="text-ivory/75 max-w-xl mx-auto text-sm sm:text-base mb-8">
+                    تواصل معنا الآن عبر الواتساب أو منصات التواصل الاجتماعي لتأكيد موعدك والاستفسار عن الباكدجات المتاحة
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-6">
+                    <a id="cta-whatsapp-btn" href="https://wa.me/201009817285" target="_blank" rel="noopener noreferrer"
+                       class="btn-gold w-full sm:w-auto px-9 py-4 rounded-2xl font-extrabold text-sm sm:text-base flex items-center justify-center gap-2.5 shadow-xl">
+                        <span class="w-5 h-5" id="cta-wa-icon"></span>
+                        <span>♡ احجز يومك الان ♡ عبر واتساب</span>
+                    </a>
+                </div>
+
+                <!-- Social Icons Strip -->
+                <div class="flex items-center justify-center gap-3" id="cta-social-strip"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. LUXURY FOOTER ==================== -->
+    <footer id="footer" class="border-t border-gold/20 bg-velvet/90 pt-16 pb-10 px-4 sm:px-8 mt-10">
+        <div class="max-w-7xl mx-auto text-center">
+            <h3 id="footer-brand-name" class="font-serif text-2xl sm:text-4xl font-bold text-gold-gradient mb-2">
+                ♡ POTOGRAPHY AHMEDSalem X PH ♡🏅
+            </h3>
+            <p class="text-gold/90 text-sm font-semibold mb-3">♡ احجز يومك الان ♡</p>
+            <p class="text-ivory/55 text-xs sm:text-sm max-w-md mx-auto mb-7">
+                للحجز والاستفسار المباشر: <a id="footer-phone-link" href="https://wa.me/201009817285" target="_blank" rel="noopener noreferrer" class="text-ivory hover:text-gold font-bold inline-block" dir="ltr">010****7285</a>
+            </p>
+
+            <!-- Footer Social Icons -->
+            <div class="flex items-center justify-center gap-4 mb-10" id="footer-social-strip"></div>
+
+            <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ivory/45">
+                <p>© <span id="current-year"></span> <span id="copyright-brand">♡ POTOGRAPHY AHMEDSalem X PH ♡🏅</span> — جميع الحقوق محفوظة.</p>
+                <div class="flex items-center gap-4">
+                    <span id="sync-status-badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[11px] text-ivory/70">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                        <span>حفظ فوري نشط</span>
+                    </span>
+                    <button onclick="openOwnerModal()" class="text-gold/75 hover:text-gold transition flex items-center gap-1.5 font-semibold">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                        </svg>
+                        <span>لوحة تحكم المالك</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== 9. FLOATING WHATSAPP BUTTON ==================== -->
+    <a id="floating-wa" href="https://wa.me/201009817285" target="_blank" rel="noopener noreferrer" aria-label="تواصل عبر واتساب"
+       class="whatsapp-pulse fixed bottom-5 left-5 z-40 w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-2xl hover:scale-110 transition">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <!-- ==================== LIGHTBOX MODAL ==================== -->
+    <div id="lightbox" class="fixed inset-0 z-[100] hidden bg-black/95 backdrop-blur-md flex flex-col items-center justify-center p-4" onclick="closeLightbox(event)">
+        <button onclick="closeLightbox(true)" class="absolute top-5 right-5 w-11 h-11 rounded-full bg-white/10 hover:bg-gold hover:text-obsidian text-white flex items-center justify-center transition z-20" aria-label="إغلاق">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+
+        <button onclick="navigateLightbox(-1, event)" class="absolute right-3 sm:right-8 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-obsidian/70 border border-gold/40 text-gold hover:bg-gold hover:text-obsidian flex items-center justify-center transition z-20" aria-label="السابق">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        </button>
+        <button onclick="navigateLightbox(1, event)" class="absolute left-3 sm:left-8 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-obsidian/70 border border-gold/40 text-gold hover:bg-gold hover:text-obsidian flex items-center justify-center transition z-20" aria-label="التالي">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+        </button>
+
+        <div class="max-w-4xl w-full flex flex-col items-center" onclick="event.stopPropagation()">
+            <img id="lightbox-img" src="" alt="" class="max-h-[68vh] w-auto rounded-2xl border border-gold/40 shadow-2xl object-contain">
+            <div class="text-center mt-5">
+                <span id="lightbox-cat" class="inline-block text-[11px] font-bold text-gold bg-gold/10 border border-gold/30 px-3 py-1 rounded-full mb-2"></span>
+                <h3 id="lightbox-caption" class="font-serif text-xl sm:text-2xl font-bold text-ivory mb-4"></h3>
+                <a id="lightbox-wa-cta" href="#" target="_blank" rel="noopener noreferrer"
+                   class="btn-gold inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-xs sm:text-sm shadow-xl">
+                    <span>عايز سيشن بنفس الستايل؟</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== TOAST NOTIFICATION ==================== -->
+    <div id="toast" class="fixed top-24 left-1/2 -translate-x-1/2 z-[160] hidden max-w-[92vw]">
+        <div class="glass-card border-gold px-5 py-3.5 rounded-2xl shadow-2xl flex items-center gap-3 text-xs sm:text-sm font-semibold text-ivory">
+            <span id="toast-dot" class="w-2.5 h-2.5 rounded-full bg-gold shrink-0"></span>
+            <span id="toast-msg">تمت العملية بنجاح</span>
+        </div>
+    </div>
+
+    <!-- ==================== OWNER LOGIN & DASHBOARD MODAL ==================== -->
+    <div id="owner-modal" class="fixed inset-0 z-[120] hidden bg-black/85 backdrop-blur-md flex items-center justify-center p-3 sm:p-6">
+        <div class="glass-card w-full max-w-4xl rounded-3xl border border-gold/45 shadow-2xl overflow-hidden flex flex-col max-h-[92vh]">
+            <!-- Modal Header -->
+            <div class="flex items-center justify-between px-5 sm:px-7 py-4 border-b border-gold/20 bg-obsidian/80">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-3 h-3 rounded-full bg-gold"></span>
+                    <h3 id="owner-modal-title" class="font-serif text-xl sm:text-2xl font-bold text-gold-gradient">دخول المالك</h3>
+                </div>
+                <button onclick="closeOwnerModal()" class="w-9 h-9 rounded-full bg-white/5 hover:bg-gold hover:text-obsidian text-ivory/80 flex items-center justify-center transition">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="p-5 sm:p-7 overflow-y-auto flex-1">
+                <!-- LOGIN VIEW (No visible hints of default credentials) -->
+                <div id="owner-login-view" class="max-w-md mx-auto py-4">
+                    <p class="text-ivory/75 text-sm text-center mb-6 leading-relaxed">
+                        أدخل بيانات حساب المالك للوصول إلى لوحة التحكم وإضافة الصور أو تعديل الأسعار والباكدجات.
+                    </p>
+                    <form onsubmit="handleOwnerLogin(event)" class="space-y-4">
+                        <div>
+                            <label class="block text-xs text-gold font-bold mb-1.5">البريد الإلكتروني أو اسم الدخول</label>
+                            <input type="text" id="login-email" required placeholder="البريد الإلكتروني أو اسم الدخول"
+                                   class="w-full bg-obsidian border border-gold/30 rounded-xl px-4 py-3 text-sm text-ivory focus:outline-none focus:border-gold">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-gold font-bold mb-1.5">كلمة السر</label>
+                            <input type="password" id="login-password" required placeholder="كلمة السر"
+                                   class="w-full bg-obsidian border border-gold/30 rounded-xl px-4 py-3 text-sm text-ivory focus:outline-none focus:border-gold">
+                        </div>
+                        <p id="login-error" class="text-red-400 text-xs hidden font-semibold"></p>
+                        <button type="submit" class="btn-gold w-full py-3.5 rounded-xl font-extrabold text-sm">
+                            دخول إلى لوحة التحكم
+                        </button>
+                    </form>
+                </div>
+
+                <!-- DASHBOARD VIEW -->
+                <div id="owner-dash-view" class="hidden space-y-6">
+                    <!-- Navigation Tabs -->
+                    <div class="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-4">
+                        <div class="flex flex-wrap gap-2">
+                            <button onclick="switchOwnerTab('photos')" id="otab-photos" class="owner-tab px-3.5 py-2 rounded-xl text-xs font-bold bg-gold text-obsidian transition">1. الصور</button>
+                            <button onclick="switchOwnerTab('packages')" id="otab-packages" class="owner-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-white/5 text-ivory/80 hover:text-gold transition">2. الباكدجات والأسعار</button>
+                            <button onclick="switchOwnerTab('settings')" id="otab-settings" class="owner-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-white/5 text-ivory/80 hover:text-gold transition">3. الروابط والإعدادات</button>
+                            <button onclick="switchOwnerTab('firebase')" id="otab-firebase" class="owner-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-white/5 text-ivory/80 hover:text-gold transition">4. مزامنة Firebase</button>
+                            <button onclick="switchOwnerTab('auth')" id="otab-auth" class="owner-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-white/5 text-ivory/80 hover:text-gold transition">5. بيانات الدخول</button>
+                        </div>
+                        <button onclick="handleOwnerLogout()" class="text-xs px-3.5 py-2 rounded-xl border border-red-400/40 text-red-400 hover:bg-red-500 hover:text-white transition font-bold">
+                            تسجيل خروج
+                        </button>
+                    </div>
+
+                    <!-- TAB 1: PHOTOS MANAGEMENT (Uncompressed original quality from phone or direct URL) -->
+                    <div id="opanel-photos" class="space-y-6">
+                        <form onsubmit="handleAddPhoto(event)" class="bg-obsidian/70 border border-gold/25 rounded-2xl p-4 sm:p-5 space-y-4">
+                            <h4 class="text-sm font-bold text-gold">إضافة صورة جديدة للكتالوج (بجودتها الأصلية الكاملة)</h4>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <div>
+                                    <label class="block text-xs text-ivory/70 mb-1">وصف الصورة (Caption)</label>
+                                    <input type="text" id="new-photo-caption" required placeholder="مثال: جلسة تصوير الغروب"
+                                           class="w-full bg-velvet border border-white/15 rounded-xl px-3.5 py-2.5 text-sm text-ivory focus:border-gold outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-xs text-ivory/70 mb-1">التصنيف</label>
+                                    <select id="new-photo-category" class="w-full bg-velvet border border-white/15 rounded-xl px-3.5 py-2.5 text-sm text-ivory focus:border-gold outline-none">
+                                        <option value="فوتوسيشن">فوتوسيشن</option>
+                                        <option value="كتب كتاب">كتب كتاب</option>
+                                        <option value="فرح">فرح</option>
+                                        <option value="تفاصيل العرسان">تفاصيل العرسان</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs text-ivory/70 mb-1">رابط الصورة المباشر (Image URL) أو اختر صورة من الهاتف بدون ضغط</label>
+                                <input type="url" id="new-photo-url" placeholder="https://..."
+                                       class="w-full bg-velvet border border-white/15 rounded-xl px-3.5 py-2.5 text-sm text-ivory focus:border-gold outline-none mb-2">
+                                <input type="file" id="new-photo-file" accept="image/*"
+                                       class="w-full text-xs text-ivory/70 file:ml-3 file:py-2 file:px-4 file:rounded-xl file:border-0 file:bg-gold/20 file:text-gold hover:file:bg-gold/30 cursor-pointer">
+                            </div>
+                            <button type="submit" class="btn-gold px-6 py-2.5 rounded-xl font-bold text-xs sm:text-sm">إضافة الصورة الآن</button>
+                        </form>
+
+                        <div>
+                            <h4 class="text-sm font-bold text-ivory mb-3">الصور الحالية (<span id="dash-photo-count">0</span>)</h4>
+                            <div id="dash-photos-list" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3"></div>
+                        </div>
+                    </div>
+
+                    <!-- TAB 2: PACKAGES MANAGEMENT -->
+                    <div id="opanel-packages" class="hidden space-y-6">
+                        <form id="pkg-form" onsubmit="handleSavePackage(event)" class="bg-obsidian/70 border border-gold/25 rounded-2xl p-4 sm:p-5 space-y-4">
+                            <div class="flex items-center justify-between">
+                                <h4 id="pkg-form-heading" class="text-sm font-bold text-gold">إضافة / تعديل باكدج</h4>
+                                <button type="button" onclick="resetPkgForm()" class="text-xs text-ivory/60 hover:text-gold">مسح الحقول</button>
+                            </div>
+                            <input type="hidden" id="edit-pkg-id">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <div>
+                                    <label class="block text-xs text-ivory/70 mb-1">اسم الباكدج</label>
+                                    <input type="text" id="pkg-name" required placeholder="مثال: الباكدج الذهبية VIP"
+                                           class="w-full bg-velvet border border-white/15 rounded-xl px-3.5 py-2.5 text-sm text-ivory focus:border-gold outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-xs text-ivory/70 mb-1">السعر (مثال: 11,500 ج.م)</label>
+                                    <input type="text" id="pkg-price" required placeholder="11,500 ج.م"
+                                           class="w-full bg-velvet border border-white/15 rounded-xl px-3.5 py-2.5 text-sm text-ivory focus:border-gold outline-none">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs text-ivory/70 mb-1">المميزات (كل ميزة في سطر جديد)</label>
+                                <textarea id="pkg-features" rows="4" required placeholder="تغطية 10 ساعات كاملة&#10;فيديو ريلز سينمائي&#10;ألبوم ملكي فاخر"
+                                          class="w-full bg-velvet border border-white/15 rounded-xl px-3.5 py-2.5 text-sm text-ivory focus:border-gold outline-none"></textarea>
+                            </div>
+                            <label class="flex items-center gap-2 text-xs text-ivory/85 cursor-pointer">
+                                <input type="checkbox" id="pkg-featured" class="accent-gold w-4 h-4">
+                                <span>تمييز الباكدج بعلامة "الأكثر طلباً" والإطار الذهبي المضيء</span>
+                            </label>
+                            <button type="submit" class="btn-gold px-6 py-2.5 rounded-xl font-bold text-xs sm:text-sm">حفظ الباكدج وتحديث الروابط</button>
+                        </form>
+
+                        <div id="dash-packages-list" class="space-y-3"></div>
+                    </div>
+
+                    <!-- TAB 3: SETTINGS & SOCIAL LINKS -->
+                    <div id="opanel-settings" class="hidden">
+                        <form onsubmit="handleSaveSettings(event)" class="bg-obsidian/70 border border-gold/25 rounded-2xl p-4 sm:p-5 space-y-4">
+                            <h4 class="text-sm font-bold text-gold">إعدادات البراند وروابط التواصل</h4>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <div>
+                                    <label class="block text-xs text-ivory/70 mb-1">اسم البراند</label>
+                                    <input type="text" id="set-brand" required class="w-full bg-velvet border border-white/15 rounded-xl px-3.5 py-2.5 text-sm text-ivory focus:border-gold outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-xs text-ivory/70 mb-1">رقم الواتساب (بدون +)</label>
+                                    <input type="text" id="set-wa" required class="w-full bg-velvet border border-white/15 rounded-xl px-3.5 py-2.5 text-sm text-ivory focus:border-gold outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-xs text-ivory/70 mb-1">رابط فيسبوك</label>
+                                    <input type="url" id="set-fb" required class="w-full bg-velvet border border-white/15 rounded-xl px-3.5 py-2.5 text-sm text-ivory focus:border-gold outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-xs text-ivory/70 mb-1">رابط انستجرام</label>
+                                    <input type="url" id="set-ig" required class="w-full bg-velvet border border-white/15 rounded-xl px-3.5 py-2.5 text-sm text-ivory focus:border-gold outline-none">
+                                </div>
+                                <div class="sm:col-span-2">
+                                    <label class="block text-xs text-ivory/70 mb-1">رابط تيك توك</label>
+                                    <input type="url" id="set-tt" required class="w-full bg-velvet border border-white/15 rounded-xl px-3.5 py-2.5 text-sm text-ivory focus:border-gold outline-none">
+                                </div>
+                            </div>
+                            <button type="submit" class="btn-gold px-6 py-2.5 rounded-xl font-bold text-xs sm:text-sm">حفظ الإعدادات</button>
+                        </form>
+                    </div>
+
+                    <!-- TAB 4: FIREBASE LIVE SYNC & RULES -->
+                    <div id="opanel-firebase" class="hidden space-y-5">
+                        <form onsubmit="handleSaveFirebaseConfig(event)" class="bg-obsidian/70 border border-gold/25 rounded-2xl p-4 sm:p-5 space-y-4">
+                            <div class="flex items-center justify-between">
+                                <h4 class="text-sm font-bold text-gold">ربط Firebase للمزامنة الفورية مع كل الزوار</h4>
+                                <span id="fb-connection-badge" class="text-[11px] px-2.5 py-0.5 rounded-full bg-white/10 text-ivory/75">محلي (LocalStorage)</span>
+                            </div>
+                            <p class="text-xs text-ivory/65 leading-relaxed">
+                                الصق بيانات مشروع Firebase الخاصة بك هنا ليتم حفظ الباكدجات والأسعار والروابط والصور في Firestore وتظهر فوراً لكل من يفتح رابط البايو.
+                            </p>
+                            <div>
+                                <label class="block text-xs text-ivory/70 mb-1">Firebase Config (JSON)</label>
+                                <textarea id="fb-config-input" rows="6" placeholder='{"apiKey":"...","authDomain":"...","projectId":"...","storageBucket":"...","messagingSenderId":"...","appId":"..."}'
+                                          class="w-full bg-velvet border border-white/15 rounded-xl px-3.5 py-2.5 text-xs text-ivory focus:border-gold outline-none font-mono"></textarea>
+                            </div>
+                            <div class="flex flex-wrap items-center gap-3">
+                                <button type="submit" class="btn-gold px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm">حفظ وتفعيل المزامنة السحابية</button>
+                                <button type="button" onclick="clearFirebaseConfig()" class="px-4 py-2.5 rounded-xl border border-white/15 text-xs text-ivory/75 hover:text-ivory transition">فصل Firebase</button>
+                            </div>
+                        </form>
+
+                        <!-- Ready-to-copy Firestore Rules -->
+                        <div class="bg-obsidian/70 border border-white/15 rounded-2xl p-4 sm:p-5 space-y-3">
+                            <div class="flex items-center justify-between">
+                                <h4 class="text-sm font-bold text-gold">قواعد الأمان الجاهزة للنسخ (Firestore Rules)</h4>
+                                <button type="button" onclick="copyRuleText('firestore-rules-code')" class="text-xs text-gold hover:underline font-bold">نسخ القواعد</button>
+                            </div>
+                            <pre id="firestore-rules-code" class="bg-velvet border border-white/10 rounded-xl p-3 text-[11px] text-ivory/85 overflow-x-auto">rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if true;
+    }
+  }
+}</pre>
+                        </div>
+                    </div>
+
+                    <!-- TAB 5: OWNER CREDENTIALS -->
+                    <div id="opanel-auth" class="hidden">
+                        <form onsubmit="handleUpdateCredentials(event)" class="bg-obsidian/70 border border-gold/25 rounded-2xl p-4 sm:p-5 space-y-4 max-w-md">
+                            <h4 class="text-sm font-bold text-gold">تحديث بيانات دخول المالك</h4>
+                            <p class="text-[11px] text-ivory/60">
+                                الحساب الحالي: <span id="masked-account-display" class="text-gold font-bold" dir="ltr">010****7285</span>
+                            </p>
+                            <div>
+                                <label class="block text-xs text-ivory/70 mb-1">البريد الإلكتروني أو اسم الدخول الجديد</label>
+                                <input type="text" id="new-admin-email" required placeholder="البريد الإلكتروني أو اسم الدخول الجديد" class="w-full bg-velvet border border-white/15 rounded-xl px-3.5 py-2.5 text-sm text-ivory focus:border-gold outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs text-ivory/70 mb-1">كلمة السر الجديدة</label>
+                                <input type="password" id="new-admin-pass" required minlength="4" placeholder="كلمة السر الجديدة" class="w-full bg-velvet border border-white/15 rounded-xl px-3.5 py-2.5 text-sm text-ivory focus:border-gold outline-none">
+                            </div>
+                            <button type="submit" class="btn-gold px-6 py-2.5 rounded-xl font-bold text-xs sm:text-sm">تحديث بيانات الدخول</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== APPLICATION LOGIC ==================== -->
+    <script type="module">
+        import { initializeApp, getApps } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getFirestore, doc, setDoc, deleteDoc, onSnapshot, collection } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // Crisp Inline SVG Social Icons
+        const ICONS = {
+            whatsapp: `<svg class="w-full h-full" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>`,
+            facebook: `<svg class="w-full h-full" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>`,
+            instagram: `<svg class="w-full h-full" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>`,
+            tiktok: `<svg class="w-full h-full" fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>`
+        };
+
+        const STORAGE_KEY = 'ahmed_salem_catalog_v3';
+        const FB_CONFIG_KEY = 'ahmed_salem_fb_config_v1';
+
+        // Default Brand Catalog Data
+        const DEFAULT_DATA = {
+            auth: {
+                email: '01009817285',
+                pass: '995987'
+            },
+            settings: {
+                brandName: '♡ POTOGRAPHY AHMEDSalem X PH ♡🏅',
+                whatsapp: '201009817285',
+                facebook: 'https://www.facebook.com/share/1FW7eXwRPL/?mibextid=wwXIfr',
+                instagram: 'https://www.instagram.com/ahmedsalemphotographer?avpt=MTdta2V2dXp4ZDd5Zg==',
+                tiktok: 'https://www.tiktok.com/@a_hme_d_10?_r=1&_t=ZS-9CBI6eJyxIS'
+            },
+            photos: [
+                { id: 'ph1', caption: 'لحظة اللقاء الأول — إطلالة سينمائية', category: 'فرح', url: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80' },
+                { id: 'ph2', caption: 'جلسة غروب رومانسية باللون الذهبي', category: 'فوتوسيشن', url: 'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=80' },
+                { id: 'ph3', caption: 'مراسم كتب الكتاب بتوقيع أنيق', category: 'كتب كتاب', url: 'https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=900&q=80' },
+                { id: 'ph4', caption: 'تفاصيل الخواتم وبوكيه الورد الملكي', category: 'تفاصيل العرسان', url: 'https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=900&q=80' },
+                { id: 'ph5', caption: 'أناقة الفرح والرقصة الأولى', category: 'فرح', url: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80' },
+                { id: 'ph6', caption: 'فوتوسيشن كلاسيك بأسلوب المجلات', category: 'فوتوسيشن', url: 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=900&q=80' }
+            ],
+            packages: [
+                {
+                    id: 'pkg_katb',
+                    name: 'سيشن / كتب كتاب',
+                    price: '4,000 ج.م',
+                    featured: false,
+                    features: [
+                        'تغطية 3 ساعات كاملة',
+                        'تسليم 150 صورة معدلة سينمائياً',
+                        'ميني ألبوم مطبوع أنيق',
+                        'نسخة ديجيتال بأعلى جودة'
+                    ]
+                },
+                {
+                    id: 'pkg_silver',
+                    name: 'الباكدج الفضية (Silver)',
+                    price: '7,000 ج.م',
+                    featured: false,
+                    features: [
+                        'تغطية تصوير 6 ساعات كاملة',
+                        'تسليم 300 صورة معدلة باحترافية',
+                        'ألبوم مطبوع فاخر مقاس 30×40',
+                        'بوكس خشبي + فلاشة بكامل الصور'
+                    ]
+                },
+                {
+                    id: 'pkg_gold',
+                    name: 'الباكدج الذهبية VIP',
+                    price: '11,500 ج.م',
+                    featured: true,
+                    features: [
+                        'تغطية اليوم كامل (10 ساعات)',
+                        'مصوران لتغطية كل الزوايا والتفاصيل',
+                        'فيديو برومو ريلز سينمائي 4K',
+                        'ألبوم ملكي ديجيتال + ميني ألبوم',
+                        'تابلوه كانفاس كبير جاهز للعرض'
+                    ]
+                },
+                {
+                    id: 'pkg_royal',
+                    name: 'الباكدج الملكية الشاملة',
+                    price: '18,000 ج.م',
+                    featured: false,
+                    features: [
+                        'تغطية يوم كامل بلا حدود + تحضيرات',
+                        'فريق كامل (فوتو + فيديو سينمائي)',
+                        'فوتوسيشن خارجي في يوم منفصل',
+                        'فيلم زفاف كامل + برومو تشويقي',
+                        'ألبومين فاخرين + بوكس إهداء ملكي'
+                    ]
+                }
+            ]
+        };
+
+        let appData = loadInitialData();
+        let currentFilter = 'الكل';
+        let lightboxIndex = 0;
+        let isOwnerLoggedIn = false;
+
+        // Firebase Runtime State
+        let fbDb = null;
+        let fbConnected = false;
+
+        function loadInitialData() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (!raw) return structuredClone(DEFAULT_DATA);
+                const parsed = JSON.parse(raw);
+                return {
+                    auth: { ...DEFAULT_DATA.auth, ...(parsed.auth || {}) },
+                    settings: { ...DEFAULT_DATA.settings, ...(parsed.settings || {}) },
+                    photos: Array.isArray(parsed.photos) ? parsed.photos : [...DEFAULT_DATA.photos],
+                    packages: Array.isArray(parsed.packages) ? parsed.packages : [...DEFAULT_DATA.packages]
+                };
+            } catch (e) {
+                return structuredClone(DEFAULT_DATA);
+            }
+        }
+
+        function persistLocal() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(appData));
+            } catch (e) {
+                showToast('الصورة ذات حجم كبير جداً؛ يُفضّل وضع رابط صورة مباشر (URL) لضمان الحفظ السريع.', true);
+            }
+        }
+
+        function maskAccountIdentifier(val) {
+            const clean = String(val || '').trim();
+            if (!clean) return '••••••••';
+            if (clean.includes('@')) {
+                const [userPart, domainPart] = clean.split('@');
+                const prefix = userPart.slice(0, 2);
+                return `${prefix}****@${domainPart || 'domain.com'}`;
+            }
+            if (clean.length > 6) {
+                return `${clean.slice(0, 3)}****${clean.slice(-4)}`;
+            }
+            return `${clean.slice(0, 2)}****`;
+        }
+
+        // ==================== FIREBASE SYNC ENGINE ====================
+        function initFirebaseFromConfig(configObj) {
+            try {
+                if (!configObj || !configObj.apiKey || !configObj.projectId) return false;
+                const app = getApps().length ? getApps()[0] : initializeApp(configObj);
+                fbDb = getFirestore(app);
+                fbConnected = true;
+
+                const badge = document.getElementById('fb-connection-badge');
+                if (badge) {
+                    badge.textContent = 'متصل سحابياً (Firebase Live)';
+                    badge.className = 'text-[11px] px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-bold';
+                }
+
+                const statusBadge = document.getElementById('sync-status-badge');
+                if (statusBadge) {
+                    statusBadge.innerHTML = `<span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span><span>مزامنة مباشرة نشطة</span>`;
+                }
+
+                // Real-time Settings Listener
+                onSnapshot(doc(fbDb, 'catalog', 'settings'), (snap) => {
+                    if (snap.exists()) {
+                        appData.settings = { ...appData.settings, ...snap.data() };
+                        persistLocal();
+                        renderAll();
+                    }
+                }, () => {});
+
+                // Real-time Photos Listener
+                onSnapshot(collection(fbDb, 'catalog_photos'), (snap) => {
+                    if (!snap.empty) {
+                        appData.photos = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+                        persistLocal();
+                        renderCatalog();
+                        renderDashboardLists();
+                    }
+                }, () => {});
+
+                // Real-time Packages Listener
+                onSnapshot(collection(fbDb, 'catalog_packages'), (snap) => {
+                    if (!snap.empty) {
+                        appData.packages = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+                        persistLocal();
+                        renderPackages();
+                        renderDashboardLists();
+                    }
+                }, () => {});
+
+                return true;
+            } catch (err) {
+                console.warn('Firebase init error:', err);
+                return false;
+            }
+        }
+
+        const savedFbConfigRaw = localStorage.getItem(FB_CONFIG_KEY);
+        if (savedFbConfigRaw) {
+            document.getElementById('fb-config-input').value = savedFbConfigRaw;
+            try {
+                initFirebaseFromConfig(JSON.parse(savedFbConfigRaw));
+            } catch (e) {}
+        }
+
+        window.handleSaveFirebaseConfig = async function(e) {
+            e.preventDefault();
+            const raw = document.getElementById('fb-config-input').value.trim();
+            try {
+                const parsed = JSON.parse(raw);
+                const ok = initFirebaseFromConfig(parsed);
+                if (!ok) {
+                    showToast('يرجى التأكد من صحة بيانات Firebase Config', true);
+                    return;
+                }
+                localStorage.setItem(FB_CONFIG_KEY, JSON.stringify(parsed, null, 2));
+
+                if (fbDb) {
+                    await setDoc(doc(fbDb, 'catalog', 'settings'), appData.settings);
+                    for (const p of appData.photos) {
+                        await setDoc(doc(fbDb, 'catalog_photos', p.id), p);
+                    }
+                    for (const pkg of appData.packages) {
+                        await setDoc(doc(fbDb, 'catalog_packages', pkg.id), pkg);
+                    }
+                }
+                showToast('تم تفعيل المزامنة المباشرة عبر Firebase بنجاح!');
+            } catch (err) {
+                showToast('صيغة JSON غير صحيحة، راجع البيانات وأعد المحاولة', true);
+            }
+        };
+
+        window.clearFirebaseConfig = function() {
+            localStorage.removeItem(FB_CONFIG_KEY);
+            fbDb = null;
+            fbConnected = false;
+            document.getElementById('fb-config-input').value = '';
+            const badge = document.getElementById('fb-connection-badge');
+            if (badge) {
+                badge.textContent = 'محلي (LocalStorage)';
+                badge.className = 'text-[11px] px-2.5 py-0.5 rounded-full bg-white/10 text-ivory/75';
+            }
+            const statusBadge = document.getElementById('sync-status-badge');
+            if (statusBadge) {
+                statusBadge.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-400"></span><span>حفظ فوري نشط</span>`;
+            }
+            showToast('تم فصل Firebase والعودة إلى الحفظ الفوري');
+        };
+
+        window.copyRuleText = function(elementId) {
+            const el = document.getElementById(elementId);
+            if (!el) return;
+            copyTextToClipboard(el.textContent.trim(), 'تم نسخ قواعد الأمان بنجاح!');
+        };
+
+        // ==================== RENDERING ====================
+        function renderAll() {
+            const s = appData.settings;
+            const waClean = s.whatsapp.replace(/[^0-9]/g, '');
+            const greetingMsg = `أهلاً بك يا أستاذ أحمد، كنت حابب أستفسر عن حجز تصوير زفاف مع ${s.brandName}`;
+            const waUrl = `https://wa.me/${waClean}?text=${encodeURIComponent(greetingMsg)}`;
+
+            document.getElementById('nav-brand-name').textContent = s.brandName;
+            document.getElementById('hero-brand-name').textContent = s.brandName;
+            document.getElementById('footer-brand-name').textContent = s.brandName;
+            document.getElementById('copyright-brand').textContent = s.brandName;
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            document.getElementById('floating-wa').href = waUrl;
+            document.getElementById('cta-whatsapp-btn').href = waUrl;
+            document.getElementById('cta-wa-icon').innerHTML = ICONS.whatsapp;
+
+            const phoneLocal = waClean.startsWith('20') ? '0' + waClean.slice(2) : waClean;
+            document.getElementById('footer-phone-link').textContent = maskAccountIdentifier(phoneLocal);
+            document.getElementById('footer-phone-link').href = `https://wa.me/${waClean}`;
+
+            const socialStripHTML = `
+                <a href="${s.facebook}" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
+                   onclick="copyBookingMessage('فيسبوك')"
+                   class="w-11 h-11 rounded-2xl glass-card flex items-center justify-center text-ivory/85 hover:text-gold hover:-translate-y-1 transition p-2.5">
+                   ${ICONS.facebook}
+                </a>
+                <a href="${s.instagram}" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
+                   onclick="copyBookingMessage('انستجرام')"
+                   class="w-11 h-11 rounded-2xl glass-card flex items-center justify-center text-ivory/85 hover:text-gold hover:-translate-y-1 transition p-2.5">
+                   ${ICONS.instagram}
+                </a>
+                <a href="${s.tiktok}" target="_blank" rel="noopener noreferrer" aria-label="TikTok"
+                   onclick="copyBookingMessage('تيك توك')"
+                   class="w-11 h-11 rounded-2xl glass-card flex items-center justify-center text-ivory/85 hover:text-gold hover:-translate-y-1 transition p-2.5">
+                   ${ICONS.tiktok}
+                </a>
+                <a href="${waUrl}" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+                   class="w-11 h-11 rounded-2xl glass-card flex items-center justify-center text-[#25D366] hover:bg-[#25D366] hover:text-white hover:-translate-y-1 transition p-2.5">
+                   ${ICONS.whatsapp}
+                </a>
+            `;
+            document.getElementById('cta-social-strip').innerHTML = socialStripHTML;
+            document.getElementById('footer-social-strip').innerHTML = socialStripHTML;
+
+            // Fill Settings & Masked Auth Display
+            document.getElementById('set-brand').value = s.brandName;
+            document.getElementById('set-wa').value = s.whatsapp;
+            document.getElementById('set-fb').value = s.facebook;
+            document.getElementById('set-ig').value = s.instagram;
+            document.getElementById('set-tt').value = s.tiktok;
+            document.getElementById('masked-account-display').textContent = maskAccountIdentifier(appData.auth.email);
+
+            renderCatalog();
+            renderPackages();
+            renderDashboardLists();
+        }
+
+        function getFilteredPhotos() {
+            return currentFilter === 'الكل'
+                ? appData.photos
+                : appData.photos.filter(p => p.category === currentFilter);
+        }
+
+        function renderCatalog() {
+            const grid = document.getElementById('catalog-grid');
+            const list = getFilteredPhotos();
+
+            if (!list.length) {
+                grid.innerHTML = `<div class="col-span-full text-center py-14 text-ivory/50">لا توجد صور في هذا التصنيف حالياً.</div>`;
+                return;
+            }
+
+            grid.innerHTML = list.map((p, idx) => `
+                <div class="catalog-item group relative overflow-hidden rounded-3xl glass-card cursor-pointer aspect-[4/5]"
+                     onclick="openLightbox(${idx})">
+                    <img src="${p.url}"
+                         onerror="this.src='https://placehold.co/600x750/141416/d4af37?text=Ahmed+Salem'"
+                         alt="${p.caption}"
+                         class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/25 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-400 flex flex-col justify-end p-6">
+                        <span class="text-[11px] font-bold text-gold bg-obsidian/70 border border-gold/40 w-fit px-3 py-1 rounded-full mb-2">${p.category}</span>
+                        <h3 class="font-serif text-xl font-bold text-ivory leading-snug">${p.caption}</h3>
+                        <span class="mt-2 text-xs text-ivory/75">مشاهدة الصورة بالحجم الكامل ↗</span>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderPackages() {
+            const grid = document.getElementById('packages-grid');
+            const s = appData.settings;
+            const waClean = s.whatsapp.replace(/[^0-9]/g, '');
+
+            grid.innerHTML = appData.packages.map(pkg => {
+                const bookingMsg = `أهلاً بك يا أستاذ أحمد، كنت حابب أستفسر وأحجز باكدج "${pkg.name}" بسعر ${pkg.price} — من كتالوج ${s.brandName}.`;
+                const waUrl = `https://wa.me/${waClean}?text=${encodeURIComponent(bookingMsg)}`;
+                const safeMsg = bookingMsg.replace(/'/g, "\\'");
+                const safeName = pkg.name.replace(/'/g, "\\'");
+
+                return `
+                    <div class="${pkg.featured ? 'featured-shimmer xl:-translate-y-3' : 'glass-card'} rounded-3xl p-6 flex flex-col justify-between relative">
+                        ${pkg.featured ? `
+                            <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 whitespace-nowrap bg-gradient-to-r from-gold-dark via-gold to-gold-light text-obsidian text-[11px] font-extrabold px-4 py-1 rounded-full shadow-lg">
+                                الأكثر طلباً ★
+                            </div>
+                        ` : ''}
+
+                        <div>
+                            <h3 class="font-serif text-2xl font-bold ${pkg.featured ? 'text-gold-gradient' : 'text-ivory'} mb-2">${pkg.name}</h3>
+                            <div class="text-3xl font-extrabold text-ivory mb-5 pb-4 border-b border-gold/20">${pkg.price}</div>
+
+                            <ul class="space-y-3 mb-7">
+                                ${(pkg.features || []).map(f => `
+                                    <li class="flex items-start gap-2.5 text-xs sm:text-sm text-ivory/85 leading-relaxed">
+                                        <span class="text-gold mt-0.5 shrink-0">✦</span>
+                                        <span>${f}</span>
+                                    </li>
+                                `).join('')}
+                            </ul>
+                        </div>
+
+                        <div class="space-y-3">
+                            <!-- Direct WhatsApp Booking Button -->
+                            <a href="${waUrl}" target="_blank" rel="noopener noreferrer"
+                               class="w-full py-3.5 px-4 rounded-2xl font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 transition shadow-lg ${pkg.featured ? 'btn-gold' : 'bg-[#25D366]/15 border border-[#25D366]/55 text-[#25D366] hover:bg-[#25D366] hover:text-white'}">
+                                <span class="w-4 h-4 shrink-0">${ICONS.whatsapp}</span>
+                                <span>♡ احجز يومك الان ♡ عبر واتساب</span>
+                            </a>
+
+                            <!-- Facebook, Instagram & TikTok Icons Row Under Every Package -->
+                            <div class="flex items-center justify-center gap-2.5 pt-2.5 border-t border-white/10">
+                                <span class="text-[11px] text-ivory/50">أو احجز عبر:</span>
+                                <a href="${s.facebook}" target="_blank" rel="noopener noreferrer" aria-label="حجز عبر فيسبوك"
+                                   onclick="copyBookingMessage('فيسبوك', '${safeMsg}', '${safeName}')"
+                                   class="w-8 h-8 rounded-xl bg-white/5 border border-gold/25 flex items-center justify-center text-ivory/80 hover:bg-[#1877F2] hover:text-white hover:border-[#1877F2] transition p-1.5">
+                                   ${ICONS.facebook}
+                                </a>
+                                <a href="${s.instagram}" target="_blank" rel="noopener noreferrer" aria-label="حجز عبر انستجرام"
+                                   onclick="copyBookingMessage('انستجرام', '${safeMsg}', '${safeName}')"
+                                   class="w-8 h-8 rounded-xl bg-white/5 border border-gold/25 flex items-center justify-center text-ivory/80 hover:bg-pink-600 hover:text-white hover:border-transparent transition p-1.5">
+                                   ${ICONS.instagram}
+                                </a>
+                                <a href="${s.tiktok}" target="_blank" rel="noopener noreferrer" aria-label="حجز عبر تيك توك"
+                                   onclick="copyBookingMessage('تيك توك', '${safeMsg}', '${safeName}')"
+                                   class="w-8 h-8 rounded-xl bg-white/5 border border-gold/25 flex items-center justify-center text-ivory/80 hover:bg-black hover:text-gold hover:border-gold transition p-1.5">
+                                   ${ICONS.tiktok}
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function renderDashboardLists() {
+            document.getElementById('dash-photo-count').textContent = appData.photos.length;
+            document.getElementById('dash-photos-list').innerHTML = appData.photos.map(p => `
+                <div class="relative rounded-xl overflow-hidden border border-white/15 aspect-square bg-velvet group">
+                    <img src="${p.url}" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/200x200/141416/d4af37?text=IMG'">
+                    <div class="absolute inset-0 bg-black/75 opacity-0 group-hover:opacity-100 transition flex flex-col items-center justify-center p-2 text-center">
+                        <span class="text-[10px] text-gold font-bold mb-1">${p.category}</span>
+                        <span class="text-[11px] text-ivory truncate w-full mb-2">${p.caption}</span>
+                        <button onclick="deletePhoto('${p.id}')" class="bg-red-500 hover:bg-red-600 text-white text-[11px] font-bold px-3 py-1 rounded-lg">حذف</button>
+                    </div>
+                </div>
+            `).join('');
+
+            document.getElementById('dash-packages-list').innerHTML = appData.packages.map(pkg => `
+                <div class="bg-obsidian/60 border border-white/15 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <h5 class="font-bold text-ivory text-sm">${pkg.name}</h5>
+                            ${pkg.featured ? '<span class="text-[10px] bg-gold text-obsidian px-2 py-0.5 rounded-full font-bold">الأكثر طلباً</span>' : ''}
+                        </div>
+                        <div class="text-gold text-sm font-bold">${pkg.price}</div>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button onclick="editPackage('${pkg.id}')" class="px-3.5 py-1.5 rounded-xl bg-gold/20 text-gold hover:bg-gold hover:text-obsidian text-xs font-bold transition">تعديل</button>
+                        <button onclick="deletePackage('${pkg.id}')" class="px-3.5 py-1.5 rounded-xl bg-red-500/20 text-red-400 hover:bg-red-500 hover:text-white text-xs font-bold transition">حذف</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // ==================== GALLERY & LIGHTBOX ====================
+        window.filterCatalog = function(cat) {
+            currentFilter = cat;
+            document.querySelectorAll('.filter-pill').forEach(btn => {
+                if (btn.dataset.filter === cat) {
+                    btn.className = 'filter-pill px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition bg-gold text-obsidian border border-gold shadow-lg';
+                } else {
+                    btn.className = 'filter-pill px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition glass-card text-ivory/80 hover:text-gold';
+                }
+            });
+            renderCatalog();
+        };
+
+        window.openLightbox = function(index) {
+            const list = getFilteredPhotos();
+            if (!list[index]) return;
+            lightboxIndex = index;
+            updateLightbox();
+            document.getElementById('lightbox').classList.remove('hidden');
+        };
+
+        function updateLightbox() {
+            const list = getFilteredPhotos();
+            const photo = list[lightboxIndex];
+            if (!photo) return;
+            document.getElementById('lightbox-img').src = photo.url;
+            document.getElementById('lightbox-cat').textContent = photo.category;
+            document.getElementById('lightbox-caption').textContent = photo.caption;
+
+            const waClean = appData.settings.whatsapp.replace(/[^0-9]/g, '');
+            const styleMsg = encodeURIComponent(`أهلاً بك يا أستاذ أحمد، عجبني جداً ستايل صورة "${photo.caption}" (${photo.category}) وحابب أحجز سيشن بنفس الستايل.`);
+            document.getElementById('lightbox-wa-cta').href = `https://wa.me/${waClean}?text=${styleMsg}`;
+        }
+
+        window.navigateLightbox = function(dir, e) {
+            if (e) e.stopPropagation();
+            const list = getFilteredPhotos();
+            lightboxIndex = (lightboxIndex + dir + list.length) % list.length;
+            updateLightbox();
+        };
+
+        window.closeLightbox = function(force) {
+            if (force === true || event.target.id === 'lightbox') {
+                document.getElementById('lightbox').classList.add('hidden');
+            }
+        };
+
+        // ==================== CLIPBOARD & TOAST ====================
+        function copyTextToClipboard(text, successMsg) {
+            try {
+                const ta = document.createElement('textarea');
+                ta.value = text;
+                ta.style.position = 'fixed';
+                ta.style.opacity = '0';
+                document.body.appendChild(ta);
+                ta.select();
+                document.execCommand('copy');
+                document.body.removeChild(ta);
+                showToast(successMsg);
+            } catch (err) {
+                showToast('جاري فتح الصفحة...');
+            }
+        }
+
+        window.copyBookingMessage = function(platform, customMsg, pkgName) {
+            const msg = customMsg || `أهلاً بك يا أستاذ أحمد، كنت حابب أستفسر عن حجز تصوير زفاف مع ${appData.settings.brandName}`;
+            const toastText = pkgName
+                ? `تم نسخ رسالة حجز باكدج [${pkgName}] — الصقها في محادثة ${platform} مباشرة!`
+                : `تم نسخ رسالة الترحيب والحجز — الصقها في محادثة ${platform}!`;
+            copyTextToClipboard(msg, toastText);
+        };
+
+        let toastTimer = null;
+        function showToast(msg, isError = false) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-msg').textContent = msg;
+            document.getElementById('toast-dot').className = `w-2.5 h-2.5 rounded-full shrink-0 ${isError ? 'bg-red-500' : 'bg-gold'}`;
+            toast.classList.remove('hidden');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.add('hidden'), 3600);
+        }
+
+        // ==================== OWNER AUTH & DASHBOARD ====================
+        window.openOwnerModal = function() {
+            document.getElementById('owner-modal').classList.remove('hidden');
+            updateOwnerModalView();
+        };
+
+        window.closeOwnerModal = function() {
+            document.getElementById('owner-modal').classList.add('hidden');
+        };
+
+        function updateOwnerModalView() {
+            document.getElementById('owner-login-view').classList.toggle('hidden', isOwnerLoggedIn);
+            document.getElementById('owner-dash-view').classList.toggle('hidden', !isOwnerLoggedIn);
+            document.getElementById('owner-modal-title').textContent = isOwnerLoggedIn ? 'لوحة تحكم المالك' : 'دخول المالك';
+            document.getElementById('nav-owner-label').textContent = isOwnerLoggedIn ? 'لوحة المالك' : 'دخول المالك';
+        }
+
+        window.handleOwnerLogin = function(e) {
+            e.preventDefault();
+            const em = document.getElementById('login-email').value.trim();
+            const pw = document.getElementById('login-password').value;
+            const err = document.getElementById('login-error');
+
+            if (em === appData.auth.email && pw === appData.auth.pass) {
+                isOwnerLoggedIn = true;
+                err.classList.add('hidden');
+                updateOwnerModalView();
+                showToast('أهلاً بك في لوحة تحكم المالك');
+            } else {
+                err.textContent = 'بيانات الدخول غير صحيحة، تأكد من الإيميل/الرقم وكلمة السر';
+                err.classList.remove('hidden');
+            }
+        };
+
+        window.handleOwnerLogout = function() {
+            isOwnerLoggedIn = false;
+            updateOwnerModalView();
+            closeOwnerModal();
+            showToast('تم تسجيل الخروج بنجاح');
+        };
+
+        window.switchOwnerTab = function(tab) {
+            ['photos', 'packages', 'settings', 'firebase', 'auth'].forEach(t => {
+                document.getElementById(`opanel-${t}`).classList.toggle('hidden', t !== tab);
+                const btn = document.getElementById(`otab-${t}`);
+                btn.className = t === tab
+                    ? 'owner-tab px-3.5 py-2 rounded-xl text-xs font-bold bg-gold text-obsidian transition'
+                    : 'owner-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-white/5 text-ivory/80 hover:text-gold transition';
+            });
+        };
+
+        // Photos CRUD — Uncompressed original file from phone or direct URL
+        window.handleAddPhoto = async function(e) {
+            e.preventDefault();
+            const caption = document.getElementById('new-photo-caption').value.trim();
+            const category = document.getElementById('new-photo-category').value;
+            const urlInput = document.getElementById('new-photo-url').value.trim();
+            const file = document.getElementById('new-photo-file').files[0];
+
+            const finalizeAdd = async (finalUrl) => {
+                const id = 'ph_' + Date.now();
+                const photoObj = { id, caption, category, url: finalUrl, createdAt: Date.now() };
+                appData.photos.unshift(photoObj);
+                persistLocal();
+                renderCatalog();
+                renderDashboardLists();
+                e.target.reset();
+
+                if (fbConnected && fbDb) {
+                    try {
+                        await setDoc(doc(fbDb, 'catalog_photos', id), photoObj);
+                    } catch (err) {
+                        showToast('تعذر رفع الصورة السحابية بسبب حجم الملف؛ استخدم رابط صورة مباشر للرفع السريع.', true);
+                    }
+                }
+                showToast('تمت إضافة الصورة بجودتها الكاملة بنجاح!');
+            };
+
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = async (ev) => {
+                    await finalizeAdd(ev.target.result);
+                };
+                reader.readAsDataURL(file);
+            } else if (urlInput) {
+                await finalizeAdd(urlInput);
+            } else {
+                showToast('يرجى إدخال رابط الصورة أو اختيار صورة من الجهاز', true);
+            }
+        };
+
+        window.deletePhoto = async function(id) {
+            appData.photos = appData.photos.filter(p => p.id !== id);
+            persistLocal();
+            renderCatalog();
+            renderDashboardLists();
+
+            if (fbConnected && fbDb) {
+                try {
+                    await deleteDoc(doc(fbDb, 'catalog_photos', id));
+                } catch (err) {}
+            }
+            showToast('تم حذف الصورة بنجاح');
+        };
+
+        // Packages CRUD
+        window.handleSavePackage = async function(e) {
+            e.preventDefault();
+            const editId = document.getElementById('edit-pkg-id').value;
+            const pkgObj = {
+                id: editId || ('pkg_' + Date.now()),
+                name: document.getElementById('pkg-name').value.trim(),
+                price: document.getElementById('pkg-price').value.trim(),
+                features: document.getElementById('pkg-features').value.split('\n').map(x => x.trim()).filter(Boolean),
+                featured: document.getElementById('pkg-featured').checked
+            };
+
+            if (editId) {
+                const idx = appData.packages.findIndex(p => p.id === editId);
+                if (idx > -1) appData.packages[idx] = pkgObj;
+            } else {
+                appData.packages.push(pkgObj);
+            }
+
+            persistLocal();
+            renderPackages();
+            renderDashboardLists();
+            window.resetPkgForm();
+
+            if (fbConnected && fbDb) {
+                try {
+                    await setDoc(doc(fbDb, 'catalog_packages', pkgObj.id), pkgObj);
+                } catch (err) {}
+            }
+            showToast('تم حفظ الباكدج وتحديث روابط الحجز فوراً!');
+        };
+
+        window.editPackage = function(id) {
+            const p = appData.packages.find(x => x.id === id);
+            if (!p) return;
+            document.getElementById('edit-pkg-id').value = p.id;
+            document.getElementById('pkg-name').value = p.name;
+            document.getElementById('pkg-price').value = p.price;
+            document.getElementById('pkg-features').value = (p.features || []).join('\n');
+            document.getElementById('pkg-featured').checked = !!p.featured;
+            document.getElementById('pkg-form-heading').textContent = `تعديل باكدج: ${p.name}`;
+        };
+
+        window.resetPkgForm = function() {
+            document.getElementById('pkg-form').reset();
+            document.getElementById('edit-pkg-id').value = '';
+            document.getElementById('pkg-form-heading').textContent = 'إضافة / تعديل باكدج';
+        };
+
+        window.deletePackage = async function(id) {
+            appData.packages = appData.packages.filter(p => p.id !== id);
+            persistLocal();
+            renderPackages();
+            renderDashboardLists();
+
+            if (fbConnected && fbDb) {
+                try {
+                    await deleteDoc(doc(fbDb, 'catalog_packages', id));
+                } catch (err) {}
+            }
+            showToast('تم حذف الباكدج بنجاح');
+        };
+
+        // Settings & Auth Updates
+        window.handleSaveSettings = async function(e) {
+            e.preventDefault();
+            appData.settings = {
+                brandName: document.getElementById('set-brand').value.trim(),
+                whatsapp: document.getElementById('set-wa').value.trim(),
+                facebook: document.getElementById('set-fb').value.trim(),
+                instagram: document.getElementById('set-ig').value.trim(),
+                tiktok: document.getElementById('set-tt').value.trim()
+            };
+            persistLocal();
+            renderAll();
+
+            if (fbConnected && fbDb) {
+                try {
+                    await setDoc(doc(fbDb, 'catalog', 'settings'), appData.settings);
+                } catch (err) {}
+            }
+            showToast('تم حفظ الإعدادات وروابط التواصل بنجاح!');
+        };
+
+        window.handleUpdateCredentials = function(e) {
+            e.preventDefault();
+            appData.auth = {
+                email: document.getElementById('new-admin-email').value.trim(),
+                pass: document.getElementById('new-admin-pass').value
+            };
+            persistLocal();
+            renderAll();
+            e.target.reset();
+            showToast('تم تحديث بيانات دخول المالك بنجاح!');
+        };
+
+        // Scroll Reveal Observer
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Initial Render
+        renderAll();
+    </script>
+</body>
+</html>
